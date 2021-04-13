@@ -13,11 +13,11 @@ BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by
 
 ### More information
 
-[How is Voting Related to the Social Safety Net?](https://docs.google.com/document/d/1REg7WOP-c_qfrR5dA3rDw-G3BxW2Wd6U7Ys5dh1TJS8/edit?usp=sharing)
-[Demo](https://demo.ballotnav.org/) and [Video](https://drive.google.com/file/d/176QRO4pNVmGh7kecVOEH2F8sFftd35Eb/view?usp=sharing)
-Partner Presentation - Our story and plans for the future (coming soon)
-Roadmap and Strategy (coming soon)
-Product Requirements and Features (coming soon)
+* [How is Voting Related to the Social Safety Net?](https://docs.google.com/document/d/1REg7WOP-c_qfrR5dA3rDw-G3BxW2Wd6U7Ys5dh1TJS8/edit?usp=sharing)
+* [Demo](https://demo.ballotnav.org/) and [Video](https://drive.google.com/file/d/176QRO4pNVmGh7kecVOEH2F8sFftd35Eb/view?usp=sharing)
+* Partner Presentation - Our story and plans for the future (coming soon)
+* Roadmap and Strategy (coming soon)
+* Product Requirements and Features (coming soon)
 
 ## How to Contribute 
 If you are interested in joining the team, please reach out to ballotnav@hackforla.org for available volunteer opportunities. We are currently seeking UX Researchers, data scientists, and marketing experts. 
