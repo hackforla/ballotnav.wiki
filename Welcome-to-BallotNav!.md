@@ -3,12 +3,12 @@ BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by
 ### Getting Started
 1. Read the Project [One Sheet](https://docs.google.com/document/d/1m6Dvw9D6eJhBCV5lLLlr0j27455F1BrAEclsWDePgnw/edit)
 2. Join the [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7) slack channel and introduce yourself.
-3. Slack our PMs [Randall Ellis](https://hackforla.slack.com/team/U018TL37XJ6) or [Karen Coronel](https://hackforla.slack.com/team/U010KUGJATC) with your email address.
+3. Slack our PMs - [Karen Coronel](https://hackforla.slack.com/team/U010KUGJATC) or [Stacey Scott](https://hackforla.slack.com/team/U02U9Q5DUF6) with your email address.
 4. Accept your Google Drive invite to access the shared folder and begin reviewing the content. 
-5. Add yourself to the [Team Roster](https://drive.google.com/file/d/1Zxth_WIp3j_QmCbUsIHEijRWoO-x-fsA/view?usp=sharing). Then, Slack our PM with "Added to Roster".
+5. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack our PM with "Added to Roster".
 6. Enable [Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account
 7. Review our [Project Management Board](https://github.com/hackforla/ballotnav/projects/7) to get familiar with current initiatives. 
-8. Weekly team meetings will be Tuesdays 5PM - 6PM (times listed in PT), join our Slack for Zoom link (pinned at the top).
+8. Weekly team meetings will be Tuesdays 6PM - 7PM (times listed in PT), join our Slack for Zoom link (pinned at the top).
 
 
 ### More information
@@ -19,8 +19,17 @@ BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by
 * Roadmap and Strategy (coming soon)
 * Product Requirements and Features (coming soon)
 
+###Team Resources
+
+Once you have completed everything in the “Getting Started” section and have attended two team meetings, you will get access to :
+
+* [Project Google Drive link](https://drive.google.com/drive/u/0/folders/1vtFG5I0XugZ8eJRdakAzvHUBKFm3CfG5)
+* 1Password –   HackforLA's password manager (a member perk).
+
+
 ## How to Contribute 
-If you are interested in joining the team, please reach out to ballotnav@hackforla.org for available volunteer opportunities. We are currently seeking UX Researchers, data scientists, and marketing experts. 
+If you are interested in joining the team, please reach out to ballotnav@hackforla.org for available volunteer opportunities. We are currently seeking Developers. Please check the [engineering open roles posting board](https://github.com/hackforla/engineering/projects/2#card-78296928).
+
 
 Feel free to review our [technologies doc](./TECHNOLOGIES.md)
 
