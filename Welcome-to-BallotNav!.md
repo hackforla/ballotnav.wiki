@@ -19,7 +19,7 @@ BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by
 * Roadmap and Strategy (coming soon)
 * Product Requirements and Features (coming soon)
 
-###Team Resources
+### Team Resources
 
 Once you have completed everything in the “Getting Started” section and have attended two team meetings, you will get access to :
 
