@@ -5,7 +5,7 @@ BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by
 ### Getting Started
 1. Read the Project [One Sheet](https://docs.google.com/document/d/1m6Dvw9D6eJhBCV5lLLlr0j27455F1BrAEclsWDePgnw/edit)
 2. Join the [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7) slack channel and introduce yourself.
-3. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack any of our PMs with "Added to Roster".
+3. Add yourself to the Active Users tab in the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack any of our PMs with "Added to Roster".
 4. Accept your Google Drive invite to access the shared folder and begin reviewing the content. 
 5. Enable [Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account
 6. Review our [Project Management Board](https://github.com/hackforla/ballotnav/projects/7) to get familiar with current initiatives. 
