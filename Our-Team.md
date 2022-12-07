@@ -1,15 +1,11 @@
 ## The Team
 
-* [Stacey Rebekah Scott](https://hackforla.slack.com/team/U02U9Q5DUF6) - Product Manager
 * [Karen Coronel](https://hackforla.slack.com/team/U010KUGJATC) - Product Manager
-* [Layne Mostyn](https://hackforla.slack.com/team/U032H8FJX6U) - Product Manager
 * [Jon Lam](https://hackforla.slack.com/team/U01N6C5GDA8) - UX Researcher
-* [Seyoung Lee](https://hackforla.slack.com/team/U02UZJ6VCFM) - Data Analyst
-* [Carrie Geng](https://hackforla.slack.com/team/U035Q9CHQSH) - UX Researcher
-* [Zuri Smith](https://hackforla.slack.com/team/U035UP9N5PG) - UX Resercher
+* [Chelsea Lensing](https://hackforla.slack.com/team/U03AUJC26J3) - UX Researcher
 * [Drew Stemen](https://hackforla.slack.com/team/U01AP5R8U6P) - Dev consultant
 
 
 ## Join us
 
-If you are interested in joining the team, please reach out to ballotnav@hackforla.org for available volunteer opportunities. We are currently seeking Developers. Please check the [engineering open roles posting board](https://github.com/hackforla/engineering/projects/2#card-78296928).
+If you are interested in joining the team, please reach out to us on Slack at [#ballotnav](https://hackforla.slack.com/archives/C0191KE1XB7) or emailing us at ballotnav@hackforla.org.
