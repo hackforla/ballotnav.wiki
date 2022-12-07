@@ -1,24 +1,22 @@
 # Welcome to BallotNav!
 
-BallotNav is a project at Hack for LA that aims to prevent disenfranchisement by providing reliable and up-to-date information on ballot drop-off locations across the US. Due to distrust in the postal service, misguided information from the media, an inconsistent pool of resources provided by the government, and societal shifts caused by COVID-19, it is now more important than ever to have useful resources for those hoping to have their voices heard. 
+BallotNav is a navigation tool created by Hack for LA that aims to prevent election disenfranchisement by providing reliable and up-to-date information on ballot drop-off locations, directions, times of operation, and election official contact information. 
+
+BallotNav was started in the summer of 2020 as a safe and reliable solution to the barriers voters were facing during the 2020 presidential election, such as a global pandemic, misinformation in the media around voting by mail, and budget cuts to the United States Postal Service. 
 
 ### Getting Started
 1. Read the Project [One Sheet](https://docs.google.com/document/d/1m6Dvw9D6eJhBCV5lLLlr0j27455F1BrAEclsWDePgnw/edit)
 2. Join the [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7) slack channel and introduce yourself.
-3. Add yourself to the Active Users tab in the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack any of our PMs with "Added to Roster".
-4. Accept your Google Drive invite to access the shared folder and begin reviewing the content. 
-5. Enable [Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account
-6. Review our [Project Management Board](https://github.com/hackforla/ballotnav/projects/7) to get familiar with current initiatives. 
-7. Weekly team meetings will be Tuesdays 6PM - 7PM (times listed in PT), join our Slack for Zoom link (pinned at the top).
-
+3. Add yourself to the Active Users tab in the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack [Karen Coronel](https://hackforla.slack.com/team/U010KUGJATC) with "Added to Roster".
+3. Enable [Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account
+4. Review our [Project Management Board](https://github.com/hackforla/ballotnav/projects/7) to get familiar with current initiatives. 
+5. Weekly team meetings will be Tuesdays 6PM - 7PM (times listed in PT), join our Slack channel for the meeting Zoom link (pinned at the top).
 
 ### More information
 
 * [How is Voting Related to the Social Safety Net?](https://docs.google.com/document/d/1REg7WOP-c_qfrR5dA3rDw-G3BxW2Wd6U7Ys5dh1TJS8/edit?usp=sharing)
 * [Demo](https://demo.ballotnav.org/) and [Video](https://drive.google.com/file/d/176QRO4pNVmGh7kecVOEH2F8sFftd35Eb/view?usp=sharing)
 * Partner Presentation - Our story and plans for the future (coming soon)
-* Roadmap and Strategy (coming soon)
-* Product Requirements and Features (coming soon)
 
 ### Team Resources
 
@@ -28,9 +26,8 @@ Once you have completed everything in the “Getting Started” section and have
 * 1Password –   HackforLA's password manager (a member perk).
 
 
-## How to Contribute 
-If you are interested in joining the team, please reach out to ballotnav@hackforla.org for available volunteer opportunities. We are currently seeking Developers. Please check the [engineering open roles posting board](https://github.com/hackforla/engineering/projects/2#card-78296928).
+### How to Contribute 
+If you are interested in joining the team, please message us on Slack [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7). 
 
 
 Feel free to review our [technologies doc](./TECHNOLOGIES.md)
-
