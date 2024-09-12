@@ -25,6 +25,12 @@ Once you have completed everything in the “Getting Started” section and have
 * [Project Google Drive link](https://drive.google.com/drive/u/0/folders/1vtFG5I0XugZ8eJRdakAzvHUBKFm3CfG5)
 * 1Password –   HackforLA's password manager (a member perk).
 
+#### UI/UX Resources
+
+* [Figma Link](https://www.figma.com/file/dvtVjMEBqj34a0tv5WEbMd/Ballotnav?node-id=2848%3A8580)
+* [Miro Board](https://miro.com/welcome/PCyKCSlPFNeuRMDScZGU6OSkeccnTENxtYuG4Z1lyMVPy7pm5X5jT4P2Cx6zrpbc)
+* [Usability Hub](https://app.usabilityhub.com/dashboard)
+
 
 ### How to Contribute 
 If you are interested in joining the team, please message us on Slack [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7). 
