@@ -9,7 +9,7 @@ BallotNav was started in the summer of 2020 as a safe and reliable solution to t
 2. Join the [#BallotNav](https://hackforla.slack.com/archives/C0191KE1XB7) slack channel and introduce yourself.
 3. Add yourself to the Active Users tab in the [Team Roster](https://docs.google.com/spreadsheets/d/1N7J7BiboBNJr7-lfv47yNMZnGDG_FXIYK05JTrGAd5Y/edit#gid=0) for 2022. Then, Slack [Karen Coronel](https://hackforla.slack.com/team/U010KUGJATC) with "Added to Roster".
 3. Enable [Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account
-4. Review our [Project Management Board](https://github.com/hackforla/ballotnav/projects/7) to get familiar with current initiatives. 
+4. Review our [BN: Project Board](https://github.com/orgs/hackforla/projects/102) to get familiar with current initiatives. 
 5. Weekly team meetings will be Tuesdays 6PM - 7PM (times listed in PT), join our Slack channel for the meeting Zoom link (pinned at the top).
 
 ### More information
